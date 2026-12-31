@@ -10,6 +10,7 @@ On older OCLP-supported Macs with upgraded Metal-capable GPUs (e.g. AMD Navi RX 
 
 - iMac12,2 + AMD Radeon RX 5500 XT (macOS Tahoe 26.7.2): Chrome 159 & Safari WebGL/WebGPU hardware accelerated; `ioreg` retains `iMac12,2`
 - iMac11,3 + AMD FirePro W6170M (macOS Sequoia 15.8.5): Chrome 159 WebGL/WebGPU hardware accelerated; `ioreg` retains `iMac11,3`
+- iMac11,1 + AMD Radeon RX 480 (Polaris): An outside tester confirmed that browser WebGL works with AngleModelFix alone; no impostor or compatibility patch needed.
 
 ## Boot Arguments
 
